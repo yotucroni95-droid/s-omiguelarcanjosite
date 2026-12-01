@@ -5,6 +5,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  actions: read
   pages: write
   id-token: write
 concurrency:
@@ -22,5 +23,7 @@ jobs:
       - uses: actions/upload-pages-artifact@v4
         with:
           path: .
+      - name: Aguardar disponibilidade do pacote de publicação
+        run: sleep 20
       - uses: actions/deploy-pages@v4
         id: deployment
