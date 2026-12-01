@@ -1,18 +1,32 @@
-// Exibição até o fim do domingo, no horário de Pernambuco (-03:00).
+// Exibição até o fim de 02/12, no horário de Pernambuco (-03:00).
 export const encartes = [
   {
-    "id": "fds-2026-11-27-1",
-    "titulo": "FDS de Ofertas Arrasadoras — 27, 28 e 29 de novembro — página 1",
-    "imagem": "assets/encartes/fds-2026-11-27-1.jpg",
-    "inicio": "2026-11-26T00:00:00-03:00",
-    "fim": "2026-11-30T00:00:00-03:00"
+    "id": "dia-d-2026-12-02-1",
+    "titulo": "Dia D — ofertas para 02 de dezembro — página 1",
+    "imagem": "assets/encartes/dia-d-2026-12-02-1.jpg",
+    "inicio": "2026-12-01T00:00:00-03:00",
+    "fim": "2026-12-03T00:00:00-03:00"
   },
   {
-    "id": "fds-2026-11-27-2",
-    "titulo": "FDS de Ofertas Arrasadoras — 27, 28 e 29 de novembro — página 2",
-    "imagem": "assets/encartes/fds-2026-11-27-2.jpg",
-    "inicio": "2026-11-26T00:00:00-03:00",
-    "fim": "2026-11-30T00:00:00-03:00"
+    "id": "dia-d-2026-12-02-2",
+    "titulo": "Dia D — ofertas para 02 de dezembro — página 2",
+    "imagem": "assets/encartes/dia-d-2026-12-02-2.jpg",
+    "inicio": "2026-12-01T00:00:00-03:00",
+    "fim": "2026-12-03T00:00:00-03:00"
+  },
+  {
+    "id": "dia-d-2026-12-02-3",
+    "titulo": "Dia D — ofertas para 02 de dezembro — página 3",
+    "imagem": "assets/encartes/dia-d-2026-12-02-3.jpg",
+    "inicio": "2026-12-01T00:00:00-03:00",
+    "fim": "2026-12-03T00:00:00-03:00"
+  },
+  {
+    "id": "dia-d-2026-12-02-4",
+    "titulo": "Dia D — ofertas para 02 de dezembro — página 4",
+    "imagem": "assets/encartes/dia-d-2026-12-02-4.jpg",
+    "inicio": "2026-12-01T00:00:00-03:00",
+    "fim": "2026-12-03T00:00:00-03:00"
   }
 ];
 

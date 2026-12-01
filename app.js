@@ -1,5 +1,5 @@
-import { encartes, encarteAtivo } from './encartes.js?v=encarte-20261127';
-import { horario, atualizarDoBanco } from './remoto.js?v=encarte-20261127';
+import { encartes, encarteAtivo } from './encartes.js?v=encarte-20261202';
+import { horario, atualizarDoBanco } from './remoto.js?v=encarte-20261202';
 
 const $ = (s, el = document) => el.querySelector(s);
 const FUSO = 'America/Recife';
