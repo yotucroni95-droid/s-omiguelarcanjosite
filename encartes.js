@@ -1,5 +1,11 @@
-// Exibição até o fim de 02/12, no horário de Pernambuco (-03:00).
 export const encartes = [
+  {
+    "id": "quarta-2026-12-09",
+    "titulo": "Quarta-feira da Economia — ofertas para 9 de dezembro",
+    "imagem": "assets/encartes/quarta-2026-12-09.jpg",
+    "inicio": "2026-12-08T00:00:00-03:00",
+    "fim": "2026-12-10T00:00:00-03:00"
+  },
   {
     "id": "dia-d-2026-12-02-1",
     "titulo": "Dia D — ofertas para 02 de dezembro — página 1",
