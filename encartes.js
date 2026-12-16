@@ -1,5 +1,12 @@
 export const encartes = [
   {
+    "id": "quarta-2026-12-16",
+    "titulo": "Quarta-feira da Economia — ofertas para 16 de dezembro",
+    "imagem": "assets/encartes/quarta-2026-12-16.jpg",
+    "inicio": "2026-12-15T00:00:00-03:00",
+    "fim": "2026-12-17T00:00:00-03:00"
+  },
+  {
     "id": "quarta-2026-12-09",
     "titulo": "Quarta-feira da Economia — ofertas para 9 de dezembro",
     "imagem": "assets/encartes/quarta-2026-12-09.jpg",
